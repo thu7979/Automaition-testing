@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+
+<suite name="orangeHRM">
+
+    <parameter name="UserURL" value="https://live.techpanda.org/"/>
+    <parameter name="AdminURL" value="https://live.techpanda.org/backendlogin"/>
+
+
+    <test name="Run on FIREFOX" preserve-order="true">
+
+        <parameter name="browser" value="Firefox"/>
+        <classes>
+            <class name="techpanda.Level_09_Page_URL_III_2Browser" />
+
+        </classes>
+    </test>
+
+</suite>
